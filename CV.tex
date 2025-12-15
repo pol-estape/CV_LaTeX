@@ -1,0 +1,91 @@
+% !TeX spellcheck = en_US
+\documentclass[
+    10pt,
+    A4,
+    english,
+    draft = false,
+    twoside = false,
+]{article}
+
+\usepackage{curriculum-vitae}
+\usepackage{graphicx}
+
+\begin{document}
+	%	Basic information	
+	\setname{Pol Estapé Ruiz}{}
+	\setaddress{Cerdanyola del Vallès, España}
+	\setmobile{(+34) 680 28 62 20}
+	\setmail{pestaper@gmail.com}
+	\setlinkedin{https://www.linkedin.com/in/pol-estap\%C3\%A9-i-ruiz-a09508398?utm_source=share\&utm_campaign=share_via\&utm_content=profile\&utm_medium=android_app}
+	\setgithub{https://github.com/pol-estape}
+	
+	%---------------------------------------------------------------------------------------
+	%	Title + Contact
+	%----------------------------------------------------------------------------------------
+	% Título + foto alineados
+\noindent
+\begin{minipage}[c]{0.7\textwidth}
+    \cvtitle{}
+    
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.25\textwidth}
+    \includegraphics[width=3.6cm]{foto_talent.jpg}
+    \vspace{1cm}
+\end{minipage}
+
+
+	%---------------------------------------------------------------------------------------
+	%	Sobre mi
+	%----------------------------------------------------------------------------------------
+	\cvSection{Sobre mi}
+	\CVTextBlock{Actualmente estoy cursando el último año en un grado de ingeniería informática en La Salle BCN. Me considero una persona resolutiva, efectiva y con gran capacidad de adaptación. Con especial interés y conocimiento por la ciberseguridad, inteligencia artificial y desarrollo de software, aspiro a encontrar un entorno laboral donde crecer y forjarme un futuro.}
+	%--------------------------------------------------------------------------------------
+	%	Education
+	%----------------------------------------------------------------------------------------
+	\cvSection{Educación}
+	\CVBlockWithTime{La Salle BCN}{9/2022 - 7/2026}
+	{Grado en Ingeniería Informática}{Barcelona, España}
+	{}
+    \CVBlockWithTime{Frederic Mistral}{9/2020 - 6/2022}
+	{Bachillerato Tecnológico (Media 8.8 sobre 10)}{Barcelona, España}
+	{}
+
+    %	Extra Curricular Activities
+	%----------------------------------------------------------------------------------------
+%	\newpage
+	\cvSection{Proyectos}
+	\CVBlockWithTime{Compilador}{6/2025}{Creación de un compilador desde cero}{}
+	{Programación de las siguientes etapas del compilador: lexer, parser, Analizador semántico, árbol AST, código intermedio (3@code) y código MIPS}
+	\CVBlockWithTime{VPN}{6/2024}{Instalación de una VPN usando Azure}{}
+	{Montaje y configuración de una VPN en el cloud de Microsoft Azure usando SoftEther}
+    \CVBlockWithTime{Chatbot}{6/2025}{Implementación de un ayudante personal}{}
+	{Creación de un sistema de recomendación basado en el conocimiento integrado en un único Chatbot, capaz de interpretar un usuario y generar respuestas propias.}
+
+	%---------------------------------------------------------------------------------------
+	%	Experience (Research and Industry)
+	%----------------------------------------------------------------------------------------
+%	\cvSection{Experience (Research \& Industry)}
+	\cvSection{Experiencia}
+\CVBlockWithTime{Profesor personal}{9/2022 - 6/2025}{Tutoría en materias STEM, así como de catalán y castellano} {Barcelona, España}
+	{}
+	\CVBlockWithTime{Organizador de eventos}{9/2022 - 7/2025}{Servicio y asistencia a clientes en grandes eventos empresariales}{Barcelona, España}
+	{}
+ \CVBlockWithTime{Voluntariado}{Verano 2019, 2020, 2021, 2022}{Ayuda en limpieza y cuidado forestal, así como organizador en fiesta mayor} {Barcelona, España}
+	{}
+	%---------------------------------------------------------------------------------------
+	%	Skills
+	%----------------------------------------------------------------------------------------
+	\cvSection{Habilidades}
+	\tab \begin{tabular}{r p{0.7\textwidth}}
+		\texttt{\large Lenguajes de programación} & \textbf{} C \cvContactSep C++ \cvContactSep Java \cvContactSep Python \cvContactSep HTML \cvContactSep CSS \cvContactSep JS \cvContactSep Ensamblador \cvContactSep SQL \cvContactSep Swift \tab \textbf{} \\
+		\texttt{\large Frameworks \& Herramientas} & Git  \cvContactSep Windows \cvContactSep Linux \cvContactSep IOS \cvContactSep Jupyter \cvContactSep VSCode \cvContactSep Azure \cvContactSep IntelliJ \cvContactSep MySQL \cvContactSep StarUML \\
+		\texttt{\large Lenguajes} & \textbf{Nativo:} Catalán \cvContactSep \textbf{Nativo:} Castellano \cvContactSep \textbf{Avanzado:} Inglés (CAE) \\
+	\end{tabular}\\~\\
+	%---------------------------------------------------------------------------------------
+	%	Teaching Experience
+	%----------------------------------------------------------------------------------------
+%	\cvSection{Teaching Experience}	
+	%---------------------------------------------------------------------------------------
+	
+\end{document}
